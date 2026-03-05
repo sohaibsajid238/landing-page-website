@@ -887,3 +887,139 @@ hr {
     margin: 0;
     max-width: 700px;
 }
+/* ================= TABLET ================= */
+
+@media (max-width: 900px){
+
+/* Navbar */
+.navbar{
+flex-direction: column;
+gap: 15px;
+}
+
+/* Hero Section */
+.hero{
+flex-direction: column;
+text-align: center;
+padding:40px 30px;
+}
+
+.hero-image{
+width:100%;
+height:auto;
+margin-top:30px;
+}
+
+/* Brands */
+.brands-container{
+flex-wrap:wrap;
+justify-content:center;
+}
+
+/* Services */
+.services{
+grid-template-columns:1fr;
+}
+
+/* CTA section */
+.cta-container{
+flex-direction:column;
+height:auto;
+padding:30px;
+}
+
+.cta-image img{
+margin-top:20px;
+}
+
+/* Working process */
+.process-container{
+padding-left:20px;
+padding-right:20px;
+}
+
+/* Team */
+.team-section{
+grid-template-columns: repeat(2,1fr);
+}
+
+/* Contact */
+.container{
+flex-direction:column;
+height:auto;
+padding:30px;
+}
+
+.design-area{
+width:100%;
+margin-left:0;
+text-align:center;
+border:none;
+}
+
+.deco img{
+width:250px;
+height:auto;
+margin-left:0;
+}
+
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width:600px){
+
+/* Hero text */
+.hero h1{
+font-size:32px;
+}
+
+.hero p{
+font-size:14px;
+}
+
+/* Team */
+.team-section{
+grid-template-columns:1fr;
+padding:20px;
+}
+
+/* Wrapper columns */
+.columns{
+flex-direction:column;
+}
+
+.column{
+border-right:none;
+border-bottom:1px solid rgba(255,255,255,0.2);
+padding:20px 0;
+}
+
+/* Testimonials */
+.testimonial-row{
+flex-direction:column;
+align-items:center;
+}
+
+/* Footer */
+.footer-top{
+flex-direction:column;
+align-items:flex-start;
+gap:20px;
+}
+
+.footer-bottom{
+flex-direction:column;
+gap:10px;
+text-align:center;
+}
+
+.newsletter{
+flex-direction:column;
+}
+
+.newsletter input{
+width:100%;
+}
+
+}
